@@ -1,0 +1,22 @@
+#Define name
+
+name: First Workflow
+
+#on - the event that triggers the event
+# workflow_dispatch -> starts when user manually triggers the workflow
+on: workflow_dispatch 
+
+#jobs
+jobs:
+  #define any name
+  definedJob:
+    #define runner - use specified name
+    #can choose from a list of github action runners
+    runs-on: ubuntu-latest 
+    steps:
+        #custom name: 
+      - name: Print greeting
+        run: echo "hello world"
+      - name: Pring goodbye
+        run: echo "Done"
+  
